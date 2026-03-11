@@ -273,7 +273,7 @@ function TokenStrip({ year, accent }: { year: number; accent: string }) {
 // ─── Main Explore page ────────────────────────────────────────────────────────
 export default function Explore() {
   const [year, setYear] = useState(2010);
-  const { tokens, label, accent, nearestYear } = useEraInterpolation(year);
+  const { label, accent, nearestYear } = useEraInterpolation(year);
   const navigate = useNavigate();
 
   // spring-animated year number for the counter

@@ -300,7 +300,7 @@ function Era2020() {
         </div>
         <div style={{ flex:1,overflowY:"auto",padding:"14px 18px",display:"flex",flexDirection:"column",gap:14 }}>
           <div style={{ display:"grid",gridTemplateColumns:"repeat(4,1fr)",gap:11 }}>
-            {[{label:"Followers",value:"24.8K",delta:"+12.4%",color:"#8b5cf6",icon:"👥"},{label:"Engagement",value:"8.4%",delta:"+3.2%",color:"#10b981",icon:"📊"},{label:"Reach",value:"142K",delta:"+28%",color:"#f59e0b",icon:"🌐"},{label:"Posts",value:"34",delta:"+6",color:"#ec4899",icon:"✏️"}].map((k,i)=>(
+            {[{label:"Followers",value:"24.8K",delta:"+12.4%",color:"#8b5cf6",icon:"👥"},{label:"Engagement",value:"8.4%",delta:"+3.2%",color:"#10b981",icon:"📊"},{label:"Reach",value:"142K",delta:"+28%",color:"#f59e0b",icon:"🌐"},{label:"Posts",value:"34",delta:"+6",color:"#ec4899",icon:"✏️"}].map((k)=>(
               <div key={k.label} style={{ background:"rgba(255,255,255,0.05)",backdropFilter:"blur(20px)",border:"1px solid rgba(255,255,255,0.08)",borderRadius:12,padding:"13px 14px",position:"relative",overflow:"hidden" }}>
                 <div style={{ position:"absolute",top:0,left:0,right:0,height:2,background:`linear-gradient(90deg,${k.color},transparent)` }}/>
                 <div style={{ fontSize:17,marginBottom:5 }}>{k.icon}</div>

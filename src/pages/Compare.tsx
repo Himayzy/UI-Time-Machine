@@ -135,7 +135,7 @@ export default function Compare() {
         <div style={{ display: "grid", gridTemplateColumns: "1fr auto 1fr", gap: 16, alignItems: "center" }}>
           {/* Selector A */}
           <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 6 }}>
-            {ERA_OPTIONS.map(({ year, label }) => (
+            {ERA_OPTIONS.map(({ year }) => (
               <button key={year} onClick={() => setYearA(year)}
                 style={{ padding: "10px 6px", borderRadius: 8, border: `1px solid ${yearA === year ? accentA : "rgba(255,255,255,0.07)"}`, background: yearA === year ? `${accentA}12` : "rgba(255,255,255,0.02)", cursor: "pointer", transition: "all 0.2s", textAlign: "center" }}>
                 <div style={{ color: yearA === year ? accentA : "rgba(255,255,255,0.3)", fontFamily: "'Orbitron', sans-serif", fontSize: 12, fontWeight: 700 }}>{year}</div>
@@ -150,7 +150,7 @@ export default function Compare() {
 
           {/* Selector B */}
           <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 6 }}>
-            {ERA_OPTIONS.map(({ year, label }) => (
+            {ERA_OPTIONS.map(({ year }) => (
               <button key={year} onClick={() => setYearB(year)}
                 style={{ padding: "10px 6px", borderRadius: 8, border: `1px solid ${yearB === year ? accentB : "rgba(255,255,255,0.07)"}`, background: yearB === year ? `${accentB}12` : "rgba(255,255,255,0.02)", cursor: "pointer", transition: "all 0.2s", textAlign: "center" }}>
                 <div style={{ color: yearB === year ? accentB : "rgba(255,255,255,0.3)", fontFamily: "'Orbitron', sans-serif", fontSize: 12, fontWeight: 700 }}>{year}</div>
